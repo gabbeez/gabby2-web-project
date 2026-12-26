@@ -2,3 +2,7 @@
 *.tfstate
 *.pem
 *.txt
+
+**/.terraform/
+
+**/.terraform/

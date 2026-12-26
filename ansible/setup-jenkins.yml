@@ -1,0 +1,9 @@
+- name: Install Docker and Trivy on build server
+  hosts: jenkins
+  become: true
+  tasks:
+    - name: Install Docker package
+      ansible.builtin.apt:
+        name: docker.io
+        state: present
+        update_cache: true
