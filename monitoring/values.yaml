@@ -1,0 +1,6 @@
+grafana:
+  enabled: true
+  adminPassword: change-me-local
+prometheus:
+  prometheusSpec:
+    retention: 2d
